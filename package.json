@@ -1,0 +1,24 @@
+{
+  "name": "hunt-key-scanner",
+  "version": "1.0.0",
+  "description": "Scanner automático do subreddit r/HuntShowdown para keys e DLCs com cache e Discord.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "author": "Mateus Lira Cabral",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.8",
+    "dotenv": "^16.4.5",
+    "node-cache": "^5.1.2",
+    "node-cron": "^3.0.3",
+    "snoowrap": "^1.23.0",
+    "sqlite3": "^5.1.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
